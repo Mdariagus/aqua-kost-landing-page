@@ -30,13 +30,13 @@ Built as a portfolio project and a real-world showcase for static website develo
 ## 📸 Preview
 
 ### 🏡 Hero Section
-![Hero Section](./assets/images/hero.png)
+![Hero Section](./assets/ui/Screenshot 2026-05-04 205945.png)
 
 ### 🏠 Room Showcase
-![Rooms Section](./assets/images/rooms.png)
+![Rooms Section](./assets/ui/Screenshot 2026-05-04 203931.png)
 
 ### 🖼️ Gallery Section
-![Gallery](./assets/images/gallery.png)
+![Gallery](./assets/ui/Screenshot 2026-05-04 203755.png)
 
 ### 📱 Mobile View
 ![Mobile View](./assets/images/mobile.png)
