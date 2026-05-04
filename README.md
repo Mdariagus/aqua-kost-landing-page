@@ -38,8 +38,6 @@ Built as a portfolio project and a real-world showcase for static website develo
 ### 🖼️ Gallery Section
 ![Gallery](./assets/ui/Screenshot 2026-05-04 203755.png)
 
-### 📱 Mobile View
-![Mobile View](./assets/images/mobile.png)
 
 ---
 
